@@ -1,0 +1,18 @@
+{
+  "bronze": [
+    "BRONZE-12345-ABCDE",
+    "BRONZE-67890-FGHIJ"
+  ],
+  "silver": [
+    "SILVER-11111-AAAAA",
+    "SILVER-22222-BBBBB"
+  ],
+  "gold": [
+    "GOLD-33333-CCCCC",
+    "GOLD-44444-DDDDD"
+  ],
+  "platinum": [
+    "PLAT-55555-EEEEE",
+    "PLAT-66666-FFFFF"
+  ]
+}
